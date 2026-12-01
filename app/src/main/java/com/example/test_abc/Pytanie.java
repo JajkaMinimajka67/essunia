@@ -18,4 +18,20 @@ public class Pytanie {
         this.poprawnaodp = poprawnaodp;
         czypoprawnie = false;
     }
+
+    public String getTrescPytania() {
+        return trescPytania;
+    }
+
+    public String[] getOdpowiedzi() {
+        return odpowiedzi;
+    }
+
+    public int getPoprawnaodp() {
+        return poprawnaodp;
+    }
+
+    public boolean isCzypoprawnie() {
+        return czypoprawnie;
+    }
 }

@@ -20,9 +20,7 @@ public class MainActivity extends AppCompatActivity {
     private RadioGroup radioGroup;
     private RadioButton radioButtonA, radioButtonB, radioButtonC, radioButtonD;
     private TextView textView;
-    private RadioButton[] radioButtons = new RadioButton[]{
-            radioButtonA,radioButtonB,radioButtonC,radioButtonD
-    };
+    private RadioButton[] radioButtons;
 
     private Button button;
 
@@ -44,7 +42,20 @@ public class MainActivity extends AppCompatActivity {
         radioButtonD = findViewById(R.id.radioButton4);
         textView = findViewById(R.id.textViev);
         button = findViewById(R.id.button);
+
+        radioButtons = new RadioButton[]{
+                radioButtonA,radioButtonB,radioButtonC,radioButtonD
+        };
+        utworzPytania();
         wypelnijWidokPytania(0);
+    }
+    private void wypelnijWidokPytania(int ktorePytanie) {
+        Pytanie aktualnePytanie = pytaniaArrayList.get(ktorePytanie);
+        textView.setText(aktualnePytanie.getTrescPytania());
+        for (int i = 0; i < radioButtons.length;i++) {
+            radioButtons[i].setText(aktualnePytanie.getOdpowiedzi()[i]);
+        }
+
     }
     private void utworzPytania() {
         pytaniaArrayList = new ArrayList<>();
