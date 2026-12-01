@@ -2,6 +2,7 @@ package com.example.test_abc;
 
 import android.annotation.SuppressLint;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
@@ -21,7 +22,7 @@ public class MainActivity extends AppCompatActivity {
     private RadioButton radioButtonA, radioButtonB, radioButtonC, radioButtonD;
     private TextView textView;
     private RadioButton[] radioButtons;
-
+    int aktualnePytanie;
     private Button button;
 
     @SuppressLint("MissingInflatedId")
@@ -48,6 +49,22 @@ public class MainActivity extends AppCompatActivity {
         };
         utworzPytania();
         wypelnijWidokPytania(0);
+
+        button.setOnClickListener(
+                new View.OnClickListener() {
+                    @Override
+                    public void onClick(View view) {
+                        if (aktualnePytanie++<pytaniaArrayList.size()-1){
+                            sprawdzOdp(aktualnePytanie);
+                            aktualnePytanie++;
+                            wypelnijWidokPytania(aktualnePytanie);
+                        }
+                    }
+                }
+        );
+    }
+    private boolean sprawdzOdp(int ktorePytania) {
+
     }
     private void wypelnijWidokPytania(int ktorePytanie) {
         Pytanie aktualnePytanie = pytaniaArrayList.get(ktorePytanie);
