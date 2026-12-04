@@ -56,6 +56,12 @@ public class MainActivity extends AppCompatActivity {
                     @Override
                     public void onClick(View view) {
                         if (aktualnePytanie++<pytaniaArrayList.size()-1){
+                            if(sprawdzOdp(aktualnePytanie)) {
+                                Toast.makeText(MainActivity.this, "gratulacje huncwocie", Toast.LENGTH_SHORT).show();
+                            }
+                            else {
+                                Toast.makeText(MainActivity.this, "niegrzeczny chlopczyk", Toast.LENGTH_SHORT).show();
+                            }
                             sprawdzOdp(aktualnePytanie);
                             Toast.makeText(MainActivity.this, ""+radioGroup.getCheckedRadioButtonId() + "\n"+R.id.radioButton, Toast.LENGTH_SHORT).show();
                             aktualnePytanie++;
