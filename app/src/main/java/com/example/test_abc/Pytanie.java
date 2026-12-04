@@ -19,6 +19,10 @@ public class Pytanie {
         czypoprawnie = false;
     }
 
+    public void setCzypoprawnie(boolean czypoprawnie) {
+        this.czypoprawnie = czypoprawnie;
+    }
+
     public String getTrescPytania() {
         return trescPytania;
     }
