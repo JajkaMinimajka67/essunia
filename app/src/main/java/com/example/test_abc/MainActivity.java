@@ -104,7 +104,10 @@ public class MainActivity extends AppCompatActivity {
     }
     private boolean sprawdzOdp2(int aktualnePytanie) {
         for (int i = 0; i < radioButtons.length; i++) {
-
+            if (radioButtons[i].isChecked()) {
+                pytaniaArrayList.get(aktualnePytanie).setUdzielonaOdp(i);
+                return pytaniaArrayList.get(aktualnePytanie).getUdzielonaOdp(i);
+            }
         }
     }
     private void wypelnijWidokPytania(int ktorePytanie) {
