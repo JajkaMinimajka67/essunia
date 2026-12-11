@@ -107,25 +107,25 @@ public class MainActivity extends AppCompatActivity {
         pytaniaArrayList = new ArrayList<>();
         pytaniaArrayList.add(
                 new Pytanie("Czy trela to goat",
-                        0,
-                        "kawal cwla",
+                        1,
+                        "kawal przyjaciela",
                         "Jasne mordzia",
-                        "nie byczq",
+                        "nie",
                         "niepojem")
 
         );
         pytaniaArrayList.add(
-                new Pytanie("kto jest prawiczkiem",
+                new Pytanie("czy koty liza maslo",
                         2,
-                        "nie ja",
-                        "szczurek",
+                        "tak",
+                        "nie",
                         "trela",
                         "psikuta")
 
         );
         pytaniaArrayList.add(
-                new Pytanie("kto ma bbl",
-                        3,
+                new Pytanie("kto jest dobry z matematyki",
+                        0,
                         "zygzak",
                         "seba",
                         "tomasz perla",
@@ -133,10 +133,10 @@ public class MainActivity extends AppCompatActivity {
 
         );
         pytaniaArrayList.add(
-                new Pytanie("kto ma najdluzszego-",
-                        0,
+                new Pytanie("kto ma piatke z matematyki",
+                        3,
                         "ja",
-                        "trela (slodziak taki)",
+                        "trela",
                         "tusk",
                         "kozacki")
 
