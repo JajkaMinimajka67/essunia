@@ -1,5 +1,7 @@
 package com.example.test_abc;
 
+import static android.view.View.VISIBLE;
+
 import android.annotation.SuppressLint;
 import android.os.Bundle;
 import android.view.View;
@@ -24,7 +26,7 @@ public class MainActivity extends AppCompatActivity {
     private TextView textView;
     private RadioButton[] radioButtons;
     int aktualnePytanie;
-    private Button button;
+    private Button button, buttonSprawdz;
 
     @SuppressLint("MissingInflatedId")
     @Override
@@ -44,6 +46,7 @@ public class MainActivity extends AppCompatActivity {
         radioButtonD = findViewById(R.id.radioButton4);
         textView = findViewById(R.id.textViev);
         button = findViewById(R.id.button);
+        buttonSprawdz = findViewById(R.id.button2);
 
         radioButtons = new RadioButton[]{
                 radioButtonA,radioButtonB,radioButtonC,radioButtonD
@@ -67,6 +70,9 @@ public class MainActivity extends AppCompatActivity {
                             aktualnePytanie++;
                             wypelnijWidokPytania(aktualnePytanie);
                             radioGroup.clearCheck();
+                        }
+                        else {
+                            buttonSprawdz.setVisibility(VISIBLE);
                         }
                     }
                 }
@@ -93,6 +99,12 @@ public class MainActivity extends AppCompatActivity {
         else {
             pytaniaArrayList.get(aktualnePytanie).setCzypoprawnie(false);
             return false;
+        }
+
+    }
+    private boolean sprawdzOdp2(int aktualnePytanie) {
+        for (int i = 0; i < radioButtons.length; i++) {
+
         }
     }
     private void wypelnijWidokPytania(int ktorePytanie) {

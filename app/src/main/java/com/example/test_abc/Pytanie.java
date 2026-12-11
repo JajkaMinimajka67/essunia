@@ -7,6 +7,8 @@ public class Pytanie {
     private int poprawnaodp;
     private boolean czypoprawnie;
 
+    private int udzielonaOdp;
+
     public Pytanie(String trescPytania, int poprawnaodp, String odpA , String odpB, String odpC, String odpD) {
         odpowiedzi = new String[] {
                 odpA,
@@ -17,6 +19,15 @@ public class Pytanie {
         this.trescPytania = trescPytania;
         this.poprawnaodp = poprawnaodp;
         czypoprawnie = false;
+        udzielonaOdp = -1;
+    }
+
+    public int getUdzielonaOdp() {
+        return udzielonaOdp;
+    }
+
+    public void setUdzielonaOdp(int udzielonaOdp) {
+        this.udzielonaOdp = udzielonaOdp;
     }
 
     public void setCzypoprawnie(boolean czypoprawnie) {
